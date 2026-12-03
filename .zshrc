@@ -13,7 +13,7 @@ plugins=(
   # zsh-autocomplete
   # zsh-history-substring-search
   zsh-syntax-highlighting
-  you-should-use
+  # you-should-use
   # emoji
   # emoji-clock
 )
@@ -35,10 +35,10 @@ unsetopt SHARE_HISTORY
 export HISTCONTROL=ignoreboth:erasedups
 
 ### EXPORT
-# export TERM="xterm-256color"                      # getting proper colors
-# export HISTORY_IGNORE="(ls|cd|pwd|exit|sudo reboot|history|cd -|cd ..)"
-# export EDITOR="emacsclient -t -a ''"              # $EDITOR use Emacs in terminal
-# export VISUAL="emacsclient -c -a emacs"           # $VISUAL use Emacs in GUI mode
+export TERM="xterm-256color"                      # getting proper colors
+export HISTORY_IGNORE="(ls|cd|pwd|exit|sudo reboot|history|cd -|cd ..)"
+export EDITOR="emacsclient -t -a ''"              # $EDITOR use Emacs in terminal
+export VISUAL="emacsclient -c -a emacs"           # $VISUAL use Emacs in GUI mode
 # (cat ~/.cache/wal/sequences &)
 ### SET FZF DEFAULTS
 export FZF_DEFAULT_OPTS="--layout=reverse --exact --border=bold --border=rounded --margin=3% --color=dark"
